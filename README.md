@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/0704-binary-search) |
 ## Linked List
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [2119-a-number-after-a-double-reversal](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/2235-add-two-integers) |
@@ -101,4 +103,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/deepasripushparaj-commits/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
